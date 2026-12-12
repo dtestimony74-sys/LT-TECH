@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Elfsight WhatsApp Chat | Untitled WhatsApp Chat -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-ec1f70e9-0a2c-4687-9659-c06c6fffb841" data-elfsight-app-lazy></div>
+    <header>
+  <div class="nav">
+    <a class="logo" href="#home">LT <span>TECH</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+    <nav id="navLinks">
+      <a href="LT_TECH_website_index.html">Home</a>
+      <a href="product.html">Product</a>
+      <a href="about.html">About</a>
+      <a class="signup-link" href="sign.html">Sign Up</a>
+    </nav>
+  </div>
+</header>
+<section class="products" id="products">
+  <div class="section-wrap">
+    <div class="section-head"><div class="eyebrow">Our collection</div><h2>Featured <span style="color:var(--blue)">Laptops</span></h2><p>Take a look at some laptop styles. Contact LT TECH to confirm current models, specifications and prices.</p></div>
+    <div class="product-grid">
+       <article class="product-card">
+        <img src="images/MYLG7735.JPG" alt="image2">
+        <div class="product-info">
+          <span class="tag">HP LAPTOP</span>
+          <h3>HP OMEN GAMING </h3>
+          <p>Hp omen gaming core i5, 8th gen, 
+            16gb ram, 512 ssd, keyboard light, 6gb nvidia dedicated gtx 1060.
+          </p>
+          <a class="btn outline" href="sign.html">Enquire Now</a>
+        </div>
+      </article>
+      <article class="product-card"><img src="./images/image2.jpg" alt="image1">
+        <div class="product-info">
+          <span class="tag">DELL LAPTOP</span>
+          <h3>Dell Lutitude 5450 ultra 7</h3>
+          <p>Dell latitude 5450 ultra 7
+          16th gen, 512gb ssd, keyboard light,
+           14 logical, 12 core, usb port and type c port.
+        </p><a class="btn outline" href="sign.html">Enquire Now</a></div></article>
+      <article class="product-card"><img src="images/OHQQ3524.JPG" alt="IMAGE3">
+         <div class="product-info">
+          <span class="tag">HP LAPTOP</span>
+          <h3>Hp elitebook zbook firefly g8</h3>
+          <p> Hp elitebook zbook firefly g8 core i7,
+            11th gen, 16gb ram, 512ssd, keyboard light.
+          </p>
+          <a class="btn outline" href="sign.html">Enquire Now</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="products" id="products">
+  <div class="section-wrap">
+    <div class="section-head"></div>
+    <div class="product-grid">
+       <article class="product-card">
+        <img src="images/RIPU6858.JPG" alt="image2">
+        <div class="product-info">
+          <span class="tag">HP LAPTOP</span>
+          <h3>HP PROBOOK 435 RYZEN 7 PRO X360 </h3>
+          <p>Hp probook 435 ryzen 7 pro x360 16gb ram,
+            512ssd, keyboard light, touch screen,type c port,
+            usb port, fingerprint, face ID, 16 logical and 8 core very fast.
+          </p>
+          <a class="btn outline" href="sign.html">Enquire Now</a>
+        </div>
+      </article>
+      <article class="product-card"><img src="./images/image2.jpg" alt="image1">
+        <div class="product-info">
+          <span class="tag">DELL LAPTOP</span>
+          <h3>Dell Lutitude 5450 ultra 7</h3>
+          <p>Dell latitude 5450 ultra 7
+          16th gen, 512gb ssd, keyboard light,
+           14 logical, 12 core, usb port and type c port.
+        </p><a class="btn outline" href="sign.html">Enquire Now</a></div></article>
+      <article class="product-card"><img src="images/PEXZ1780.JPG" alt="IMAGE3">
+         <div class="product-info">
+          <span class="tag">DELL LAPTOP</span>
+          <h3>Dell latitude 7400 2 in 1</h3>
+          <p> Dell latitude 7400 2 in 1 core i7, 8th gen,
+            16gb ram, 512ssd, keyboard light, torch screen, 
+            type c charger
+          </p>
+          <a class="btn outline" href="sign.html">Enquire Now</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+    <script>
+const menuBtn=document.getElementById('menuBtn');
+const navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>navLinks.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('signupForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const name=document.getElementById('name').value.trim();
+  document.getElementById('formMessage').textContent=`Thank you, ${name}! Your form is ready. Connect this form to an email or website backend to receive submissions.`;
+  this.reset();
+});
+</script>
+</body>
+</html>

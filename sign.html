@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up page</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<section class="signup" id="signup">
+  <div class="section-wrap">
+    <div class="form-box">
+      <div class="eyebrow" style="text-align:center">Stay connected</div>
+
+      <h2>Sign Up</h2>
+      <p>Send us your details and tell us what kind of laptop you're looking for.</p>
+
+      <form id="signupForm">
+
+        <div class="form-grid">
+
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" placeholder="Your email" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" placeholder="Your phone number" required>
+          </div>
+
+          <div class="field">
+            <label for="interest">Laptop Interest</label>
+            <select id="interest" name="interest">
+              <option>Any available laptop</option>
+              <option>HP laptop</option>
+              <option>Dell laptop</option>
+              <option>Other brand</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="message">Message (optional)</label>
+            <textarea id="message" name="message" rows="4"
+              placeholder="Tell us your preferred specifications or budget"></textarea>
+          </div>
+
+        </div>
+
+        <button class="btn primary" type="submit">
+          Submit Enquiry
+        </button>
+
+        <div id="formMessage" role="status"></div>
+
+      </form>
+    </div>
+  </div>
+</section>
+
+<script>
+document.getElementById("signupForm").addEventListener("submit", function(e) {
+
+  
+
+  const name = document.getElementById("name").value;
+  const email = document.getElementById("email").value;
+  const phone = document.getElementById("phone").value;
+  const interest = document.getElementById("interest").value;
+  const message = document.getElementById("message").value;
+
+  const subject = encodeURIComponent("New LT TECH Customer Enquiry");
+
+  const body = encodeURIComponent(
+    "NEW CUSTOMER ENQUIRY\n\n" +
+    "Full Name: " + name + "\n" +
+    "Email Address: " + email + "\n" +
+    "Phone Number: " + phone + "\n" +
+    "Laptop Interest: " + interest + "\n" +
+    "Message: " + message
+  );
+
+  const mailtoLink =
+    "mailto:dtestimony74@gmail.com"
+
+
+});
+</script>
+<!-- Elfsight WhatsApp Chat | Untitled WhatsApp Chat -->
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div class="elfsight-app-ec1f70e9-0a2c-4687-9659-c06c6fffb841" data-elfsight-app-lazy></div>
+</body>
+</html>
